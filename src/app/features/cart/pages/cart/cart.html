@@ -31,7 +31,7 @@
                 (click)="cartService.updateQuantity(item.id, item.quantity + 1)">+</button>
             </div>
             <div class="col-2 text-end">
-              <div class="fw-bold text-primary">৳{{ item.price * item.quantity }}</div>
+              <div class="fw-bold text-primary">৳{{ item.price * item.quantity }} + 80(Delivery)</div>
               <button class="btn btn-sm btn-outline-danger mt-1"
                 (click)="cartService.removeFromCart(item.id)">🗑️</button>
             </div>

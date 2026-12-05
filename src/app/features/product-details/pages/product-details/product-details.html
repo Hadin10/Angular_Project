@@ -5,10 +5,10 @@
     <img [src]="Product.image" [alt]="Product.id" class="img-fluid">
   </div>
   <div class="d-flex justify-content-center mt-3">
-    <button class="btn btn-outline-success m-1 col-4">
+    <button class="btn btn-outline-success m-1 col-4" (click)="addToCart()">
         Add to Cart
     </button>
-    <button class="btn btn-outline-success m-1 col-4">
+    <button class="btn btn-outline-success m-1 col-4" (click)="orderNow()">
         Order Now
     </button>
   </div>
